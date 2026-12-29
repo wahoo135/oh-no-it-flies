@@ -172,7 +172,7 @@ button.reel{display:inline-block;font-size:13px;letter-spacing:.02em;margin-righ
 #panel .board12 :focus-visible{outline:3px solid #ffbf5c;outline-offset:4px}
 @media(max-width:510px){.board12{padding-inline:1.06em}.board12 header,.board12 footer{margin-inline:-1.18em}.board12 fieldset{padding-inline:.62em}.fader{gap:.35em}.plate.locked .patina{font-size:.88em}}
 
-#load13[hidden],#lesson13[hidden],#welcome13[hidden],#skip13[hidden]{display:none!important}
+#load13[hidden]{display:none!important}
 #load13{--fill:.085;position:fixed;inset:0;z-index:90;display:grid;place-items:center;background:radial-gradient(ellipse at 48% 35%,#23514a 0%,#092928 78%);font:bold clamp(14px,2.35vmin,22px)/1.4 system-ui;color:#ffedbf}
 #load13:before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,#fff1cc09 0 1px,transparent 1px 8vmin),repeating-linear-gradient(90deg,#fff1cc09 0 1px,transparent 1px 8vmin);transform:perspective(260px) rotateX(43deg) scale(2);mask-image:linear-gradient(transparent 46%,#000)}
 #load13 article{position:relative;width:min(78vw,22em);text-align:center}
@@ -186,23 +186,9 @@ button.reel{display:inline-block;font-size:13px;letter-spacing:.02em;margin-righ
 #rescue13{margin-top:1.7em}
 @keyframes track13{to{transform:translateX(-3.19em)}}
 @keyframes float13{from{transform:rotate(-11deg) translateY(.05em)}to{transform:rotate(10deg) translateY(-.3em)}}
-#lesson13{position:fixed;inset:0;z-index:21;pointer-events:none;display:flex;align-items:flex-end;justify-content:center;padding:0 10px 4.2vh;background:linear-gradient(transparent 62%,#140e08c9)}
-#task13,#welcome13{color:#fff0cf;font:650 clamp(14px,2.05vmin,18px)/1.5 system-ui;text-align:center;background:linear-gradient(136deg,#215954fa,#123b36fa);border-radius:.52em;padding:.82em 1.55em .88em;box-shadow:inset 0 0 0 2px #ffd99a77,0 0 0 .19em #321912,0 .28em #975327,0 .68em 1.73em #1b0f0a77}
-#task13{min-width:min(418px,90vw);max-width:min(93vw,610px)}
-#task13 small{letter-spacing:.12em;color:#ffcd73}
-#task13 strong{display:block;font-size:1.48em;text-shadow:0 .08em #13211b;margin:.08em auto .34em}
-#task13 kbd,#welcome13 kbd{display:inline-block;border-radius:.24em;background:#ffca68;padding:.11em .52em;color:#281508;font:900 1em system-ui;box-shadow:0 .15em #9f5424,0 .22em .2em #19120b66;margin-right:.28em}
-#task13 p{color:#d6e3cc;margin:.65em 0 .18em;line-height:1.6;font-size:.86em}
-#task13 i{display:block;height:.22em;background:#0d2e2b;margin-top:.63em;border-radius:.15em;overflow:hidden}
-#task13 b{width:0;height:100%;display:block;background:#ffc362}
-#skip13{position:absolute;top:3.5vh;right:3.4vw;background:#170e09d6;color:#ffedca;border:1px solid #ead19d8f;font-size:14px;padding:.52em .94em;border-radius:.35em}
-#lesson13 button{pointer-events:auto}#task13 button{margin-top:.6em;padding:.52em 1.8em}
-#welcome13{position:fixed;z-index:12;bottom:3.5vh;left:50%;transform:translateX(-50%);font-size:clamp(11px,1.9vmin,16px);pointer-events:none;white-space:nowrap;padding:.55em 1.18em .65em}
-#menu:not(.porch)~#welcome13,#menu[hidden]~#welcome13{display:none}
-#menu .board12 .school13 button{font-size:.9em;padding:.42em .74em;letter-spacing:.03em;margin:.23em}
-#menu .board12 .school13{display:flex;flex-wrap:wrap;justify-content:center;padding:.4em}
+#menu .board12 .save14{padding:.45em .92em .77em}
+#menu .board12 .save14 button{width:100%;padding:.45em .74em;letter-spacing:.05em}
 #menu .board12 #write13{font-size:1.27em;letter-spacing:.09em}
-@media(max-height:570px){#task13{font-size:12px;padding:.6em 1em}#task13 strong{display:inline;font-size:1.18em;margin-left:1em}#task13 p{margin:.3em 0}#welcome13{left:auto;right:3vw;transform:none}}
 @media(prefers-reduced-motion:reduce){#load13 i:before,#load13 svg{animation:none}}
 
 .comic .strip small{display:inline-block;font-size:.46em;vertical-align:middle;padding:.16em .55em;margin-left:.7em;background:#241a13;color:#ffefbc;border:2px solid currentColor;text-shadow:none;letter-spacing:.05em;border-radius:.16em}.comic .wide .comicLock{display:none}</style>
@@ -210,8 +196,6 @@ button.reel{display:inline-block;font-size:13px;letter-spacing:.02em;margin-righ
 <div id="hud" hidden><div id="top"><span id="left"></span><span id="clock"></span><span id="right"></span></div><div id="aim"></div><div id="state"></div><div id="cine"></div><b id="prompt"></b><div id="caption"></div><div id="keys"></div></div>
 <div id="shop" hidden><b>街坊速送　·　404</b><p id="wallet"></p><button onclick="buy(0)">杀虫喷雾　¥12 · 6 秒送达</button><p>空格喷射，能打进家具底部。</p><button onclick="buy(1)">曱甴屋　¥8 · 4 秒送达</button><p>送到脚边，捕杀两只经过的曱甴。</p><button class="alt" onclick="phone()">收起手机　Q</button></div>
 <div id="menu"><section id="panel">正在开门…</section></div>
-<div id="welcome13" hidden><kbd>移动鼠标</kbd>瞄准木牌　<kbd>左键</kbd>掷出拖鞋</div>
-<div id="lesson13" hidden><button id="skip13" onclick="endLesson13()">跳过练习</button><div id="task13" aria-live="polite"></div></div>
 <div id="load13" role="progressbar" aria-label="正在准备场景" aria-valuemin="0" aria-valuemax="100" aria-valuenow="8">
 <article><svg viewBox="0 0 114 105" fill="none" aria-hidden="true"><g stroke="#09201e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="rotate(32 55 53)">
 <path d="M38 42C29 6 62 0 77 16C88 27 76 51 76 77C76 104 39 105 39 79Z" fill="#922e17"/>
@@ -270,7 +254,7 @@ async function change13(next,what,first=false){
    if(transition13!==m)return
    meter13(46,what);await paint13()
    next()
-   if(!atlas){if(drill13)lessonFrame13(0);else draw(.01)}
+   if(!atlas)draw(.01)
    meter13(86,'点亮灯光');await gpu13()
    if(transition13!==m)return
    meter13(100,'准备好了');await paint13()
@@ -286,15 +270,9 @@ function decoded13(img){
  }))
 }
 function coverChoice13(i){
+ if(i===0)return change13(chapterList,'展开户型图')
+ if(i===1)return versus()
  if(i===2)return settings()
- if(i===0)return soloDoor13()
- if(!unlocked())return versus()
- if(!(bits13&1024))return learn13('match',versus)
- versus()
-}
-function soloDoor13(){
- if(!(bits13&512))return learn13('solo',()=>change13(chapterList,'展开户型图'))
- change13(chapterList,'展开户型图')
 }
 const $=id=>document.getElementById(id),T=THREE,pi=Math.PI,{sin,cos,atan2,hypot,abs,min,max}=Math,clamp=(n,a,b)=>max(a,min(n,b)),S=new T.Scene,C=new T.PerspectiveCamera(64,1,.009,35),R=new T.WebGLRenderer({canvas:$('world'),antialias:true}),ctx=$('feel').getContext('2d')
 R.outputEncoding=T.sRGBEncoding;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap
@@ -2590,7 +2568,7 @@ function prepareShot(){
 function lock(){try{$('world').requestPointerLock()?.catch(()=>{})}catch{}}
 function unlock(){if(document.pointerLockElement)document.exitPointerLock()}
 function sound(){try{audio??=new AudioContext;audio.resume();initMixer();window.speechSynthesis?.getVoices()}catch{}}
-function start(h,solo=false){if(!solo&&!unlocked())return versus();resetPorch();closeAtlas();$('menu').className='';clearImpacts();leaveNight();resetFX();sound();newGame();aiTimer=0;nav=null;role=h?'h':'r';mode='play';yaw=actor().a;pitch=h?-.72:.204;input={};paused=false;$('menu').hidden=true;$('hud').hidden=false;$('caption').textContent='';$('keys').textContent='WASD 移动　'+(h?'左键 / 空格 拍打　右键 跟瞄　Shift 下蹲　Q 手机':'按住空格飞　Q 爬腿 / 扑背　E / 右键 锁定　R 偷食　F 繁殖')+'　Esc 暂停';if(!net&&!demo&&!drill13)lock()}
+function start(h,solo=false){if(!solo&&!unlocked())return versus();resetPorch();closeAtlas();$('menu').className='';clearImpacts();leaveNight();resetFX();sound();newGame();aiTimer=0;nav=null;role=h?'h':'r';mode='play';yaw=actor().a;pitch=h?-.72:.204;input={};paused=false;$('menu').hidden=true;$('hud').hidden=false;$('caption').textContent='';$('keys').textContent='WASD 移动　'+(h?'左键 / 空格 拍打　右键 跟瞄　Shift 下蹲　Q 手机':'按住空格飞　Q 爬腿 / 扑背　E / 右键 锁定　R 偷食　F 繁殖')+'　Esc 暂停';if(!net&&!demo)lock()}
 function end(){if(g.smack?.points.length&&!g.b.length&&!finalStrike&&g.smack.age!==undefined&&g.smack.age>.5)g.smack=null;if(!finalStrike&&!g.b.length&&g.smack?.points.length){finalStrike=1.36;mode='finishHit';return}resetFX();mode='end';unlock();$('hud').hidden=$('shop').hidden=true;$('flash').style.opacity=0;panel('<small>404　/　对局结束</small><h2>'+(role==g.win?'你赢了':'你输了')+'</h2><p>'+String(g.why).replace(/[&<>]/g,'')+'</p>'+(net?'<button onclick="lobby()">返回对战大厅</button>':'<button onclick="start('+(role=='r'?0:1)+')">再来一局</button>')+'<button class="alt" onclick="home()">返回</button>')}
 function phone(){if(role!='h'||mode!='play'||paused||g.rush||demo)return;let o=$('shop');keys={};input={};drag=false;o.hidden=!o.hidden;if(o.hidden)lock();else{unlock();$('wallet').textContent='余额 ¥'+g.h.money+(g.h.order>=0?'　有订单配送中':'')}}
 function buy(i){if(g.h.order>=0||g.h.money<(i?8:12)){$('wallet').textContent=g.h.order>=0?'请等上一单送达':'余额不足';return}input.buy=i;phone()}
@@ -3568,11 +3546,10 @@ function merge13(v){
  if(porch.page&&unlocked()){
    let button=$('plate1');if(button){button.classList?.remove?.('locked');button.title=''}
  }
- if(porch.page&&bits13&256&&$('welcome13'))$('welcome13').hidden=true
  if(atlas&&!atlas.pick&&!transition13)chapterList()
 }
-function store13(bit=0){
- const k=bits13|bit|completedMask|read13()
+function store13(progress=0){
+ const k=bits13|progress|completedMask|read13()
  merge13(k)
  try{localStorage.setItem(shelf13,String(k));localStorage.setItem(old13,String(completedMask))}catch{}
  try{if(location.protocol==='https:')document.cookie='flies13='+k+'; Max-Age=31536000; Path=/; SameSite=Lax; Secure'}catch{}
@@ -4922,15 +4899,14 @@ function testVoice12(){
  silence();let u=new SpeechSynthesisUtterance('最驚佢唔係走，係識飛。')
  u.voice=voice;u.lang=voice.lang;u.volume=speechVolume;api.speak(u)
 }
-function repeat13(m){learn13(m?"match":"solo",settings)}
 function settings(){
- mainPanel();porch.config=true;$('welcome13').hidden=true
+ mainPanel();porch.config=true
  function slider(v,voice){
    let n=Math.round(100*v),name=voice?'spoken':'loud'
    return '<div class="fader"><label for="'+name+'">'+(voice?'粤语对白':'游戏音效')+'</label><input id="'+name+'" style="--meter:'+n+'%" type="range" min="0" max="100" value="'+n+'" oninput="tune12(this.value,'+voice+')" onchange="'+(voice?'testVoice12()':"sound();fx('slap',.5)")+'"><output id="'+(voice?'spokenPct':'percent')+'">'+n+'%</output></div>'
  }
  let shade=document.createElement('div')
- shade.className='desk12';shade.innerHTML='<div class="board12" role="dialog" aria-modal="true" aria-label="设置"><header>设置<button class="x12" aria-label="关闭" onclick="home()">×</button></header><fieldset><legend>声音</legend>'+slider(levelValue,false)+slider(speechVolume,true)+'<div id="voiceHint" role="status"></div></fieldset><fieldset class="school13"><legend>新手练习与进度</legend><button class="teal12" onclick="repeat13(0)">单人练习</button><button class="teal12" onclick="repeat13(1)">对战练习</button><button onclick="diary13()">存档　'+finishedChapters+'/8</button></fieldset><fieldset class="credit12"><legend>游戏制作</legend><strong>黄丽霖 <span>（Lilin Huang）</span></strong><a class="author12" href="https://huanglilin.com/" rel="noopener noreferrer" target="_blank">作者主页</a></fieldset><small>© 2026 Lilin Huang</small><footer><button class="honey12" id="configOK" onclick="home()">确定</button></footer></div>'
+ shade.className='desk12';shade.innerHTML='<div class="board12" role="dialog" aria-modal="true" aria-label="设置"><header>设置<button class="x12" aria-label="关闭" onclick="home()">×</button></header><fieldset><legend>声音</legend>'+slider(levelValue,false)+slider(speechVolume,true)+'<div id="voiceHint" role="status"></div></fieldset><fieldset class="save14"><legend>游戏进度</legend><button class="teal12" onclick="diary13()">存档　'+finishedChapters+'/8</button></fieldset><fieldset class="credit12"><legend>游戏制作</legend><strong>黄丽霖 <span>（Lilin Huang）</span></strong><a class="author12" href="https://huanglilin.com/" rel="noopener noreferrer" target="_blank">作者主页</a></fieldset><small>© 2026 Lilin Huang</small><footer><button class="honey12" id="configOK" onclick="home()">确定</button></footer></div>'
  $('panel').inert=true
  $('menu').appendChild(shade);$('configOK')?.focus?.()
 }
@@ -4949,7 +4925,7 @@ porchArm.visible=missile.visible=false
 function resetPorch(){
  if(typeof porch==='undefined'||!porch.page)return
  if(porch.config){$('panel').inert=false;$('menu').querySelector?.('.desk12')?.remove()}
- note13.visible=false;$('welcome13').hidden=true;porch.page=false;porch.config=false;porch.flight=null;wingStar.visible=false;[flip.visible,street.visible]=porch.entrance
+ note13.visible=false;porch.page=false;porch.config=false;porch.flight=null;wingStar.visible=false;[flip.visible,street.visible]=porch.entrance
  porchArm.visible=missile.visible=false
  arms.forEach(o=>o.visible=true);slipper.visible=true;body.rotation.z=body.rotation.y=0
  $('menu').className=''
@@ -4959,7 +4935,7 @@ function mainPanel(){
  panel(`<h1 aria-label="救命！蟑螂飞起来了"><span class="shout">救命！</span><span class="flier">蟑螂飞起来了</span>
  <svg viewBox="0 0 210 94" class="swoop" aria-hidden="true"><path d="M0 63Q46 105 73 53C88 20 52 22 60 47Q74 75 127 40" stroke="#ffd37a" stroke-width="2.8" fill="none" stroke-dasharray="5 7" stroke-linecap="round"/></svg><span aria-hidden="true" id="titleBug"></span></h1>
 <div class="plates">`+['单人闯关','对战模式','设置'].map((text,j)=>'<button type="button" id="plate'+j+'" class="plate '+(j?'':'active')+'" onpointerenter="selectTile('+j+')" onfocus="selectTile('+j+')" onclick="castAt('+j+',event)">'+text+'<span class="patina"></span></button>').join('')+'</div>')
- note13.visible=true;$('welcome13').hidden=!!(bits13&256);$('menu').className='porch'
+ note13.visible=true;$('menu').className='porch'
  if(!unlocked()){$('plate1').classList?.add('locked');$('plate1').title='通关全部八关后开放对战'}
  porch.entrance=[flip.visible,street.visible];flip.visible=street.visible=false
  Object.assign(porch,{page:true,chosen:0,flight:null,tx:.18,ty:.58})
@@ -4976,7 +4952,7 @@ function selectTile(i){
 function castAt(i,e){
  let p=porch
  if(!p.page||p.flight||p.config)return
- store13(256);sound();selectTile(i)
+ sound();selectTile(i)
  let node=$('plate'+i),r=node.getBoundingClientRect()
  p.tx=(e?.detail?e.clientX:r.left+r.width*.5)/innerWidth
  p.ty=(e?.detail?e.clientY:r.top+r.height*.5)/innerHeight
@@ -5203,12 +5179,11 @@ function enterNightKey(code){
  else if(use)interact()
 }
 const releaseKey=onkeyup,releaseMouse=onmouseup
-onkeyup=e=>{if(drill13)return lessonRelease13(e.code);releaseKey(e);releaseHeld(e.code)}
-onmouseup=e=>{if(drill13){drag=false;return lessonRelease13(e?.button===2?"Mouse2":"Mouse")}releaseMouse(e);if(!e||!e.button)releaseHeld('Mouse')}
+onkeyup=e=>{releaseKey(e);releaseHeld(e.code)}
+onmouseup=e=>{releaseMouse(e);if(!e||!e.button)releaseHeld('Mouse')}
 let baseDown=onkeydown,baseMove=onmousemove,baseMouse=$('world').onmousedown,baseBlur=onblur
 onkeydown=e=>{
  if(transition13)return
- if(drill13)return lessonKey13(e)
  if(e.code==='Escape'&&paused&&performance.now()-lastEscape<170)return
  if(porch.page){
    if(porch.config){if(e.code==='Escape')home();return}
@@ -5228,7 +5203,6 @@ onkeydown=e=>{
  if(!e.repeat)enterNightKey(e.code)
 }
 onblur=()=>{
- if(drill13){hushControls();drag=false;g.lock=0;return}
  if(!story)return baseBlur()
  keys={};input={};drag=false
  if(!paused&&story.mode!=='end')pauseNight()
@@ -5244,7 +5218,6 @@ onmousemove=e=>{
 }
 $('world').onmousedown=e=>{
  if(transition13)return
- if(drill13){drag=true;return lessonKey13({code:e.button===2?'Mouse2':'Mouse'})}
  if(!story)return baseMouse(e)
  if(!paused&&story.mode!=='end'){
    drag=true;if(!document.pointerLockElement)lock()
@@ -7219,155 +7192,9 @@ function sleepBlink(a,w,h){
  blink(w,h,.885*blink1+.916*blink2)
 }
 
-let drill13=null
-// One disposable world, with no story timers, progress events, or network tickets.
-const lessons13={
- solo:[
- ['走两步','W A S D','移动，拖动鼠标转头。','看准屋里的目标，完成手头的小事。'],
- ['跟着光点走','按住 F','靠近地上的饼干碎。','迷路可以按住 F，松开就停。Tab 查看户型。'],
- ['捡起碎屑','E','也可以点击左键。','靠近物品、对准它，再动手。'],
- ['低头看看','按住 Shift','蹲低一点。','蹲下能看清家具底下的动静。'],
- ['出手！','空格','瞄准蟑螂，用拖鞋拍下去。','别等它飞。打中后就能进屋了。']
- ],
- match:[
- ['屋主 · 盯紧它','按住右键','跟瞄地上的蟑螂，也可按 Shift 蹲下。','拍光所有蟑螂，或守住精神值 2 分钟就赢。'],
- ['屋主 · 拖鞋出手','空格','近身拍打，也可以按左键。','按 Q 买喷雾或诱捕屋，送到家需要时间。'],
- ['蟑螂 · 吃一口','按住 R','吃掉眼前的碎屑。','耗光屋主精神，或繁殖到 10 只就赢。'],
- ['蟑螂 · 分身','F','消耗一份食物，繁殖一只。','被拍死会接管下一只，别让屋主一网打尽。'],
- ['蟑螂 · 起飞','按住空格','持续上升，松手下降。','靠墙能攀爬。贴近小腿或后背，按 Q 爬上去。'],
- ['蟑螂 · 扑脸','按住 E','锁定屋主，光圈满了松手。','扑脸必定扣精神。屋主按提示甩头能少受伤。']
- ]}
-function learn13(kind,after){
- change13(()=>{
-   home()
-   drill13={kind,after,again:after===settings,step:0,age:0,hold:0}
-   setupLesson13(true)
-   $('lesson13').hidden=false
-   cueLesson13()
- },kind==='solo'?'布置练习场':'准备双人练习')
-}
-function setupLesson13(human){
- start(human?1:0,true);hushControls();drag=false
- let h=g.h,b=g.b[0]
- h.x=0;h.z=.56;h.a=pi;h.tilt=-1.07
- g.b.length=1
- for(let f of g.f)f.t=100
- Object.assign(g.f[0],{x:0,z:1.48})
- if(human){
-   b.z=1.48;pitch=-1.07;yaw=pi
-   if(drill13.kind==='solo'){g.b=[];g.f[0].t=0;pitch=-.78}
- }else{
-   g.f[0].z=2.05;g.f[0].t=0;yaw=0;pitch=.11
- }
- $('hud').hidden=true
-}
-function cueLesson13(){
- let m=drill13,seq=lessons13[m.kind],l=seq[m.step]
- m.age=0;m.hold=0;keys={};input={}
- if(!l){
-   const solo=m.kind==='solo';m.done=true
-   $('task13').innerHTML='<small>练习完成</small><strong>'+(solo?'可以进屋了':'一间屋，两种赢法')+'</strong><p>'+(solo?'Esc 暂停。每次通关自动保存进度。':'屋主清零或守住两分钟。蟑螂繁殖到十只，或耗光屋主精神。')+'</p><button onclick="endLesson13()">'+(m.again?'返回设置':solo?'展开户型':'选择对战')+'</button>'
-   $('skip13').hidden=true;return
- }
- $('skip13').hidden=false
- $('task13').innerHTML='<small>'+(m.kind==='solo'?'单人练习':'对战练习')+'　'+(m.step+1)+' / '+seq.length+'</small><strong>'+l[0]+'</strong><div><kbd id="do13">'+l[1]+'</kbd> '+l[2]+'</div><p>'+l[3]+'</p><i><b id="bar13"></b></i>'
-}
-function nextLesson13(){
- let m=drill13;fx('lock',.3,.08,1.3)
- m.step++;m.wait=0
- if(m.kind==='match'&&m.step===2)setupLesson13(false)
- cueLesson13()
-}
-function endLesson13(back=false){
- if(!drill13||transition13)return
- let m=drill13
- if(!back)store13(m.kind==='solo'?512:1024)
- drill13=null;$('lesson13').hidden=true;hushControls();drag=false;home()
- if(!back)m.after()
-}
-function lessonKey13(e){
- const m=drill13,c=e.code
- if(c==='Escape'){endLesson13(true);return}
- if(c==='Tab'){e.preventDefault?.();return}
- if(e.repeat||m.wait||transition13)return
- if(m.done){if(c==='Enter'||c==='Space'){e.preventDefault?.();endLesson13()}return}
- if(['Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(c))e.preventDefault?.()
- keys[c]=true
- let solo=m.kind==='solo',n=m.step
- if(solo&&n===2&&(c==='KeyE'||c==='Mouse')){
-   g.f[0].t=100;g.b=[initBug({x:0,z:1.48,a:.32})];fx('cloth',.6);nextLesson13()
- }else if((solo&&n===4||!solo&&n===1)&&(c==='Space'||c==='Mouse')){
-   if(!g.b[0])return
-   const h=g.h,b=g.b[0];h.a=yaw=angle(h,b);h.tilt=pitch=atan2(.04-eye(h),dist(b,h))
-   if(canHit(h,b)){startSwing(attackRecord([b],1.1));h.swing=.32;m.wait=.85}
- }else if(!solo&&n===3&&c==='KeyF'){
-   g.food=0;g.b.push(initBug({x:.2,z:2.03,a:.9}));fx('cloth',.59);m.wait=.55
- }
-}
-function lessonRelease13(code){
- if(!drill13)return
- keys[code]=false
- if(drill13.kind==='match'&&drill13.step===5&&code==='KeyE'&&g.lock>=LOCK_TIME&&!drill13.wait){
-   drill13.wait=.77;drill13.dash=true;fx('swish',.51)
- }else if(code==='KeyE'){g.lock=0}
-}
-function lessonFrame13(dt){
- const m=drill13,h=g.h,b=g.b[0],solo=m.kind==='solo',n=m.step
- let fill=0
- g.t-=dt
- if(m.wait){
-   m.wait-=dt
-   if(m.dash){b.z=mix(b.z,h.z+.415,1-Math.exp(-dt*8));b.y=mix(b.y,1.565,1-Math.exp(-dt*9));pitch=atan2(eye(h)-b.y,hypot(b.x-h.x,b.z-h.z));g.lock=0}
-   else if(role==='h'){h.swing=max(0,h.swing-dt);if(stroke?.impact)g.b=[]}
-   if(m.wait<=0){nextLesson13();return}
- }else if(!m.done){
-   m.age+=dt
-   const held=(yes,time)=>{m.hold=yes?m.hold+dt:0;return unit(m.hold/time)}
-   let q=1-Math.exp(-dt*9)
-   if(solo&&n===0){
-     let x=+!!keys.KeyD-!!keys.KeyA,y=+!!keys.KeyW-!!keys.KeyS
-     if(x||y){move(h,yaw+atan2(x,y),dt*1.22,true);m.hold+=dt}
-     fill=unit(m.hold/.14)
-   }else if(solo&&n===1){
-     fill=held(keys.KeyF,.49)
-     if(keys.KeyF){h.x=mix(h.x,0,q);h.z=mix(h.z,.56,q);yaw=turn(yaw,pi,q);pitch=mix(pitch,-1.064,q)}
-   }else if(role==='h'){
-     let down=keys.ShiftLeft||keys.ShiftRight
-     h.duck=mix(h.duck,down?1:0,q)
-     if(solo&&n===3)fill=held(down,.25)
-     if(!solo&&n===0)fill=held(keys.Mouse2||down,.27)
-     let target=b||g.f[0]
-     yaw=turn(yaw,angle(h,target),q);pitch=mix(pitch,atan2(.04-eye(h),dist(h,target)),q)
-   }else if(n===2){
-     fill=held(keys.KeyR,.62)
-     if(fill>=1){g.f[0].t=100;g.food=1;g.crumbs++}
-   }else if(n===4||n===5){
-     if(n===4)fill=held(keys.Space,.4)
-     if(b.y<1.19||!keys.Space)moveBug(b,{fly:keys.Space},dt)
-     let info=aimInfo(b,h)
-     yaw=turn(yaw,info.a,q);pitch=mix(pitch,info.pitch,q)
-     if(n===5){
-       g.lock=keys.KeyE?min(LOCK_TIME,g.lock+dt):0
-       $('do13').textContent=g.lock>=LOCK_TIME?'松开 E':'按住 E'
-       $('bar13').style.width=(100*g.lock/LOCK_TIME)+'%'
-     }
-   }
-   h.a=yaw;h.tilt=pitch
-   if(fill>=1){nextLesson13();return}
-   if(fill||!(n===5&&!solo))$('bar13').style.width=100*fill+'%'
- }
- draw(dt)
- if(!m.done&&!m.wait&&role==='h'){
-   const t=g.b[0]||g.f[0],p=new T.Vector3(t.x,.055,t.z).project(C)
-   const x=(p.x+1)*innerWidth/2,y=(1-p.y)*innerHeight/2
-   if(p.z<1){ctx.save();ctx.translate(x,y);ctx.strokeStyle='#ffd477';ctx.lineWidth=2.3;ctx.shadowColor='#27150a';ctx.shadowBlur=5;ctx.beginPath();ctx.arc(0,0,27+3*sin(m.age*4),0,pi*2);ctx.stroke();ctx.restore()}
- }
-}
-
 function loop(now){
  let dt=clamp((now-prev)/1000,0,.1);prev=now
  if(transition13){requestAnimationFrame(loop);return}
- if(drill13){lessonFrame13(dt);requestAnimationFrame(loop);return}
  if(mode==='finishHit'){
    draw(dt);finalStrike-=dt
    if(finalStrike<=0){g.smack=null;finalStrike=0;end()}
@@ -7703,7 +7530,7 @@ function pauseNight(){
 }
 function resultCard(a,won){
  let n=a.n,final=won&&n===8
- let ops=won&&n<8?glyph('next','进入下一关','chapterList('+(n+1)+')'):final?glyph('play','对战模式','coverChoice13(1)'):''
+ let ops=won&&n<8?glyph('next','进入下一关','chapterList('+(n+1)+')'):final?glyph('play','对战模式','versus()'):''
  ops+=glyph('again','重试','startNight('+n+','+!!a.boss+')')+glyph('map','返回户型','chapterList()')+glyph('home','返回首页','home()')
  let score=ico('heart')+g.h.hp+'　'+ico('clock')+Math.floor(a.clock/60)+':'+String(Math.floor(a.clock%60)).padStart(2,'0')
  if(final)score+='　'+ico('shoe')+a.boss.tosses
@@ -7713,7 +7540,7 @@ function resultCard(a,won){
 let hadLock=false,lastEscape=-1000
 document.addEventListener?.('pointerlockchange',()=>{
  let locked=!!document.pointerLockElement
- if(!drill13&&hadLock&&!locked&&!paused&&mode==='play'&&$('shop').hidden&&!demo&&story?.mode!=='end'){
+ if(hadLock&&!locked&&!paused&&mode==='play'&&$('shop').hidden&&!demo&&story?.mode!=='end'){
    lastEscape=performance.now()
    if(story)pauseNight();else pause()
  }
